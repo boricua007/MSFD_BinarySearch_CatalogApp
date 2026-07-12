@@ -1,0 +1,14 @@
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\bin\Debug\net10.0\MSFD_BinarySearch_CatalogApp.exe
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\bin\Debug\net10.0\MSFD_BinarySearch_CatalogApp.deps.json
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\bin\Debug\net10.0\MSFD_BinarySearch_CatalogApp.runtimeconfig.json
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\bin\Debug\net10.0\MSFD_BinarySearch_CatalogApp.dll
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\bin\Debug\net10.0\MSFD_BinarySearch_CatalogApp.pdb
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\MSFD_BinarySearch_CatalogApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\MSFD_BinarySearch_CatalogApp.AssemblyInfoInputs.cache
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\MSFD_BinarySearch_CatalogApp.AssemblyInfo.cs
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\MSFD_BinarySearch_CatalogApp.csproj.CoreCompileInputs.cache
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\MSFD_BinarySearch_CatalogApp.dll
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\refint\MSFD_BinarySearch_CatalogApp.dll
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\MSFD_BinarySearch_CatalogApp.pdb
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\MSFD_BinarySearch_CatalogApp.genruntimeconfig.cache
+C:\Users\daisy\MSFD_BinarySearch_CatalogApp\obj\Debug\net10.0\ref\MSFD_BinarySearch_CatalogApp.dll

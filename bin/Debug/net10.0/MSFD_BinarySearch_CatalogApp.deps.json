@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MSFD_BinarySearch_CatalogApp/1.0.0": {
+        "runtime": {
+          "MSFD_BinarySearch_CatalogApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MSFD_BinarySearch_CatalogApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
