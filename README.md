@@ -1,4 +1,4 @@
-# MSFD Binary Search App
+# MSFD Binary Search Catalog App
 
 ## Overview
 
