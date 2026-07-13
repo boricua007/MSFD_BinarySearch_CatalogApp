@@ -18,8 +18,8 @@ This .NET Console application demonstrates the **Binary Search** algorithm by ef
 1. **Clone the repository**
 
    ```bash
-   git clone <MSFD_BinarySearchApp>
-   cd MSFD_BinarySearchApp
+   git clone https://github.com/boricua007/MSFD_BinarySearch_CatalogApp.git
+   cd MSFD_BinarySearch_CatalogApp
    ```
 
 2. **Restore packages**
@@ -37,12 +37,12 @@ This .NET Console application demonstrates the **Binary Search** algorithm by ef
 ## Project Structure
 
 ```text
-MSFD_BinarySearchApp/
+MSFD_BinarySearch_CatalogApp/
 |
 |- Program.cs                  # Application entry point and test cases
 |- Search.cs                   # Binary Search and Linear Search implementations
 |- README.md
-|- MSFD_BinarySearchApp.csproj
+|- MSFD_BinarySearch_CatalogApp.csproj
 ```
 
 ## Algorithm Comparison
